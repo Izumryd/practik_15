@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
+
+body{
+	font-family: "Lato",	sans-serif;
+}
+.wrapper {
+	overflow: hidden;
+	min-height: 100%;
+	position: relative; 
+
+
+	display: flex;
+	flex-direction: column;
+}
+.wrapper>main {
+	flex-grow: 1;
+}
+.page__container {
+	max-width: 1260px;
+	margin: 0 auto;
+	padding: 0px 15px;
+}
+.benefits__title {
+	color: #1e212c;
+	text-align: center;
+	margin-bottom: 60px;
+} 
+.page__row {
+display: flex;
+flex-grow: 1;
+justify-content: space-around;
+padding: 0px 10px;
+flex: 1 1 25%;
+margin-bottom: 60px;
+}
+.page__column {
+	text-align: center;
+	font-weight: 700;
+	line-height: 1.6;
+}
+.page__item-red{
+	border: 1px solid #ff3f3a; 
+	border-radius: 4px;
+	min-width: 307px;
+	min-height: 46px;
+	padding: 9px;
+	color: #ff3f3a;
+}
+.page__item-red::before{
+	content: "";
+	background: url(../img/icons/Star1.png) 0 center no-repeat;
+	padding-right: 25px;
+}
+.page__item-1 {
+	min-width: 307px;
+	min-height: 46px;
+	padding: 9px 0px;
+	color: #9a9ca5; 
+}
+.page__item-1::before{
+	content: "";
+	background: url(../img/icons/like2.png) 0 center no-repeat;
+	padding-left: 25px;
+}
+.page__item-2 {
+	min-width: 307px;
+	min-height: 46px;
+	padding: 9px 0px;
+	color: #9a9ca5;
+}
+.page__item-2::before {
+	content: "";
+	background: url(../img/icons/Vector3.png) 0 center no-repeat;
+	padding-left: 25px; 
+}
+.page__item-3 {
+	min-width: 307px;
+	min-height: 46px;
+	padding: 9px 0px;
+	color: #9a9ca5;
+}
+.page__item-3::before {
+	content: "";
+	background: url(../img/icons/Vector4.png) 0 center no-repeat;
+	padding-left: 25px;	
+}
+.tutors__content {
+	display: flex;
+	align-items: center;
+	justify-content: space-between; 
+}
+.block {
+	flex: 0 0 495px; 	
+}
+.block__title {
+	font-weight: 900;
+	font-size: 32px;
+	line-height: 1.3;
+	color: #1e212c;
+	padding-bottom: 24px;
+}
+.block__text {
+	line-height: 1.6;
+	color: #424551;	
+}
+.tutors__image {
+	margin-left: 145px;
+}
+.image__img {
+	min-width: 100%;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
